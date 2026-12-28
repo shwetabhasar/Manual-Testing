@@ -1,0 +1,25 @@
+Sr. No.,Product Name,Test Scenario,Expected Result,
+1,ATM,Insert a valid ATM card,Card should be accepted,
+2,ATM,Insert an invalid ATM card,Error message should be displayed,
+3,ATM,Enter a valid PIN,User should log in successfully,
+4,ATM,Enter an incorrect PIN,Error message should be displayed,
+5,ATM,Enter incorrect PIN three times,Card should be blocked or retained as per bank rules,
+6,ATM,Check account balance,Correct balance should be displayed,
+7,ATM,Withdraw an amount within available balance,Cash should be dispensed,
+8,ATM,Withdraw more than available balance,Insufficient balance message should appear,
+9,ATM,Withdraw zero amount,Transaction should not be processed,
+10,ATM,Cancel the transaction,Transaction should be cancelled,
+11,ATM,Check mini statement,,
+,,,,
+Sr. No.,Product Name,Test Scenario,Expected Result,Actual Result
+1,ATM,Insert a valid ATM card,Card should be accepted,Not Executed
+2,ATM,Insert an invalid ATM card,Error message should be displayed,Not Executed
+3,ATM,Enter a valid PIN,User should log in successfully,Not Executed
+4,ATM,Enter an incorrect PIN,Error message should be displayed,Not Executed
+5,ATM,Enter incorrect PIN three times,Card should be blocked or retained as per bank rules,Not Executed
+6,ATM,Check account balance,Correct balance should be displayed,Not Executed
+7,ATM,Withdraw an amount within available balance,Cash should be dispensed,Not Executed
+8,ATM,Withdraw more than available balance,Insufficient balance message should appear,Not Executed
+9,ATM,Withdraw zero amount,Transaction should not be processed,Not Executed
+10,ATM,Cancel the transaction,Transaction should be cancelled,Not Executed
+11,ATM,Check mini statement,Recent transactions should be displayed,Not Executed

@@ -1,0 +1,12 @@
+Sr. No.,Product Name,Test Scenario,Expected Result,Actual Result
+1,AC,Turn on the AC,AC should start,Not Executed
+2,AC,Turn off the AC,AC should stop,Not Executed
+3,AC,Set temperature to 18°C,AC should operate at the selected temperature,Not Executed
+4,AC,Increase the temperature,Temperature setting should increase,Not Executed
+5,AC,Decrease the temperature,Temperature setting should decrease,Not Executed
+6,AC,Change fan speed to high,Fan should operate at high speed,Not Executed
+7,AC,Change fan speed to low,Fan should operate at low speed,Not Executed
+8,AC,Change mode to Cool,AC should operate in cooling mode,Not Executed
+9,AC,Change mode to Fan,Only fan mode should operate,Not Executed
+10,AC,Set timer,AC should turn on/off according to the timer setting,Not Executed
+11,AC,Use swing function,Airflow direction should change,Not Executed

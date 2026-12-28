@@ -1,0 +1,12 @@
+Sr. No.,Product Name,Test Scenario,Expected Result,Actual Result
+1,Lift,Press the floor 2 button,Lift should move to floor 2,Not Executed
+2,Lift,Press the door open button,Lift doors should open,Not Executed
+3,Lift,Press the door close button,Lift doors should close,Not Executed
+4,Lift,Enter the lift when doors are open,Passenger should enter safely,Not Executed
+5,Lift,Obstruct the door while closing,Door should reopen automatically,Not Executed
+6,Lift,Press multiple floor buttons,Lift should serve the selected floors in an appropriate sequence,Not Executed
+7,Lift,Press the emergency button,Emergency alarm or communication should activate,Not Executed
+8,Lift,Exceed the maximum weight limit,Overload warning should appear,Not Executed
+9,Lift,Press the same floor button twice,Lift should not behave abnormally,Not Executed
+10,Lift,Power failure during operation,Emergency safety system should activate,Not Executed
+11,Lift,Check floor indicator,Correct floor number should be displayed,Not Executed

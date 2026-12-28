@@ -1,0 +1,12 @@
+Sr. No.,Product Name,Test Scenario,Expected Result,Actual Result
+1,Car,Insert the key and start the engine,Engine should start,Not Executed
+2,Car,Start the car without pressing the brake (automatic car),Engine should not start or shift into drive,Not Executed
+3,Car,Apply the brakes while driving,Car should slow down or stop,Not Executed
+4,Car,Turn on headlights,Headlights should glow,Not Executed
+5,Car,Use the horn,Horn should produce sound,Not Executed
+6,Car,Turn on the indicators,Selected indicator should blink,Not Executed
+7,Car,Use the windshield wipers,Wipers should operate properly,Not Executed
+8,Car,Fasten the seat belt,Seat belt warning should turn off,Not Executed
+9,Car,Drive with the door open,Door warning should be displayed,Not Executed
+10,Car,Check fuel level,Correct fuel level should be displayed,Not Executed
+11,Car,Reverse the car,Reverse camera or parking sensor should activate if equipped,Not Executed

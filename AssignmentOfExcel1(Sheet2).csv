@@ -1,0 +1,6 @@
+TC_ID,Steps,Expected Result,Actual Result,Comments ,Status
+1,Launch the Browser,Broser should be launch sucessfully,Browser is launch successfully,,
+2,Open OrangeHRM & login page visible,Orange HRM should be display & visible successfully,Orange  HRM is ddisplay & visible successfully,,
+3,Enter Username,Username should be enter successfully ,Username is enter successfully,,
+4,Enter Password,Password should be entered successfully,Password is entered successfully,,
+5,Hit the login button,Dashboard page should be displayed successfully,Dashboard page is displayed successfully,,

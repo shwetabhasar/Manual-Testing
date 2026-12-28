@@ -1,0 +1,12 @@
+Sr. No.,Product Name,Test Scenario,Expected Result,Actual Result
+1,Calculator,Addition of two positive numbers,Correct sum should be displayed,Not Executed
+2,Calculator,Subtraction of two numbers,Correct difference should be displayed,Not Executed
+3,Calculator,Multiplication of two numbers,Correct product should be displayed,Not Executed
+4,Calculator,Division of two numbers,Correct quotient should be displayed,Not Executed
+5,Calculator,Divide a number by zero,Error or undefined message should appear,Not Executed
+6,Calculator,Add negative numbers,Correct result should be displayed,Not Executed
+7,Calculator,Press the AC/C button,Display should be cleared,Not Executed
+8,Calculator,Perform decimal calculations,Correct decimal result should appear,Not Executed
+9,Calculator,Press equals without entering an expression,No incorrect result should appear,Not Executed
+10,Calculator,Perform multiple operations,Correct result should be displayed according to operator precedence,Not Executed
+11,Calculator,Press backspace,Last entered digit should be deleted,Not Executed
